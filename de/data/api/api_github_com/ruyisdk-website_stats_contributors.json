@@ -91,7 +91,7 @@
       }
     },
     {
-      "total": 15,
+      "total": 16,
       "author": {
         "login": "xijing21",
         "id": 84754181,
@@ -136,7 +136,7 @@
       }
     },
     {
-      "total": 474,
+      "total": 529,
       "author": {
         "login": "weilinfox",
         "id": 54651938,
@@ -146,7 +146,7 @@
     }
   ],
   "ruyisdk_org_data": {
-    "generatedAt": "2026-11-20T07:03:13.304Z",
+    "generatedAt": "2026-12-02T15:24:57.563Z",
     "source": "https://api.github.com/repos/ruyisdk/ruyisdk-website/stats/contributors"
   }
 }

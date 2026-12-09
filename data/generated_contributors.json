@@ -7,21 +7,21 @@
       "name": "xen0n",
       "avatarUrl": "https://avatars.githubusercontent.com/u/1175567?v=4",
       "github": "https://github.com/xen0n",
-      "contributions": 2413
+      "contributions": 2451
     },
     {
       "id": 54651938,
       "name": "weilinfox",
       "avatarUrl": "https://avatars.githubusercontent.com/u/54651938?v=4",
       "github": "https://github.com/weilinfox",
-      "contributions": 752
+      "contributions": 807
     },
     {
       "id": 84754181,
       "name": "xijing21",
       "avatarUrl": "https://avatars.githubusercontent.com/u/84754181?v=4",
       "github": "https://github.com/xijing21",
-      "contributions": 362
+      "contributions": 363
     },
     {
       "id": 29089388,
@@ -49,7 +49,14 @@
       "name": "U2FsdGVkX1",
       "avatarUrl": "https://avatars.githubusercontent.com/u/11484206?v=4",
       "github": "https://github.com/U2FsdGVkX1",
-      "contributions": 116
+      "contributions": 117
+    },
+    {
+      "id": 95552651,
+      "name": "sisungo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/95552651?v=4",
+      "github": "https://github.com/sisungo",
+      "contributions": 82
     },
     {
       "id": 22784008,
@@ -71,13 +78,6 @@
       "avatarUrl": "https://avatars.githubusercontent.com/u/16155165?v=4",
       "github": "https://github.com/ArchFeh",
       "contributions": 80
-    },
-    {
-      "id": 95552651,
-      "name": "sisungo",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/95552651?v=4",
-      "github": "https://github.com/sisungo",
-      "contributions": 76
     },
     {
       "id": 198067605,
@@ -150,6 +150,13 @@
       "contributions": 21
     },
     {
+      "id": 101803232,
+      "name": "DuoQilai",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/101803232?v=4",
+      "github": "https://github.com/DuoQilai",
+      "contributions": 20
+    },
+    {
       "id": 45998863,
       "name": "saicogn",
       "avatarUrl": "https://avatars.githubusercontent.com/u/45998863?v=4",
@@ -185,13 +192,6 @@
       "contributions": 17
     },
     {
-      "id": 101803232,
-      "name": "DuoQilai",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/101803232?v=4",
-      "github": "https://github.com/DuoQilai",
-      "contributions": 16
-    },
-    {
       "id": 43837589,
       "name": "joy2myself",
       "avatarUrl": "https://avatars.githubusercontent.com/u/43837589?v=4",
@@ -210,6 +210,13 @@
       "name": "RealFYang",
       "avatarUrl": "https://avatars.githubusercontent.com/u/70937056?v=4",
       "github": "https://github.com/RealFYang",
+      "contributions": 14
+    },
+    {
+      "id": 53076703,
+      "name": "MalachiteN",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/53076703?v=4",
+      "github": "https://github.com/MalachiteN",
       "contributions": 14
     },
     {
@@ -283,18 +290,18 @@
       "contributions": 8
     },
     {
-      "id": 53076703,
-      "name": "MalachiteN",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/53076703?v=4",
-      "github": "https://github.com/MalachiteN",
-      "contributions": 8
-    },
-    {
       "id": 183165673,
       "name": "ZihanCheng63",
       "avatarUrl": "https://avatars.githubusercontent.com/u/183165673?v=4",
       "github": "https://github.com/ZihanCheng63",
       "contributions": 8
+    },
+    {
+      "id": 282112564,
+      "name": "zhangyuxii",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/282112564?v=4",
+      "github": "https://github.com/zhangyuxii",
+      "contributions": 7
     },
     {
       "id": 168000702,
@@ -315,13 +322,6 @@
       "name": "Glavo",
       "avatarUrl": "https://avatars.githubusercontent.com/u/20694662?v=4",
       "github": "https://github.com/Glavo",
-      "contributions": 6
-    },
-    {
-      "id": 282112564,
-      "name": "zhangyuxii",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/282112564?v=4",
-      "github": "https://github.com/zhangyuxii",
       "contributions": 6
     },
     {
@@ -530,15 +530,15 @@
   ],
   "totals": {
     "contributors": 75,
-    "commits": 5307,
-    "pullRequests": 2503,
-    "issues": 96,
-    "stars": 127,
+    "commits": 5419,
+    "pullRequests": 2573,
+    "issues": 82,
+    "stars": 128,
     "forks": 187,
     "watches": 20
   },
   "ruyisdk_org_data": {
-    "generatedAt": "2026-11-20T07:20:01.488Z",
+    "generatedAt": "2026-12-04T10:11:49.241Z",
     "source": "https://ruyisdk.org/contributors"
   }
 }
