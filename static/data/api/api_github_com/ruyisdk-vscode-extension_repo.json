@@ -3,11 +3,11 @@
     "stargazers_count": 2,
     "forks_count": 12,
     "subscribers_count": 1,
-    "open_issues_count": 5,
-    "prs_count": 224
+    "open_issues_count": 12,
+    "prs_count": 238
   },
   "ruyisdk_org_data": {
-    "generatedAt": "2026-12-04T09:50:30.787Z",
+    "generatedAt": "2026-12-24T23:24:36.360Z",
     "source": "https://api.github.com/repos/ruyisdk/ruyisdk-vscode-extension"
   }
 }
