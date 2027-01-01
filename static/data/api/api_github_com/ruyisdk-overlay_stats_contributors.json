@@ -1,7 +1,7 @@
 {
   "data": [
     {
-      "total": 100,
+      "total": 106,
       "author": {
         "login": "xen0n",
         "id": 1175567,
@@ -11,7 +11,7 @@
     }
   ],
   "ruyisdk_org_data": {
-    "generatedAt": "2026-12-04T09:50:33.797Z",
+    "generatedAt": "2027-01-01T00:11:49.390Z",
     "source": "https://api.github.com/repos/ruyisdk/ruyisdk-overlay/stats/contributors"
   }
 }

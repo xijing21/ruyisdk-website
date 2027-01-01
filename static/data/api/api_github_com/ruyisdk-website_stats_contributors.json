@@ -12,19 +12,19 @@
     {
       "total": 1,
       "author": {
-        "login": "NX-lite",
-        "id": 281237347,
-        "avatar_url": "https://avatars.githubusercontent.com/u/281237347?v=4",
-        "html_url": "https://github.com/NX-lite"
-      }
-    },
-    {
-      "total": 1,
-      "author": {
         "login": "KevinMX",
         "id": 17025286,
         "avatar_url": "https://avatars.githubusercontent.com/u/17025286?v=4",
         "html_url": "https://github.com/KevinMX"
+      }
+    },
+    {
+      "total": 2,
+      "author": {
+        "login": "pzhlkj6612",
+        "id": 29089388,
+        "avatar_url": "https://avatars.githubusercontent.com/u/29089388?v=4",
+        "html_url": "https://github.com/pzhlkj6612"
       }
     },
     {
@@ -43,6 +43,15 @@
         "id": 1802104,
         "avatar_url": "https://avatars.githubusercontent.com/u/1802104?v=4",
         "html_url": "https://github.com/lazyparser"
+      }
+    },
+    {
+      "total": 4,
+      "author": {
+        "login": "NX-lite",
+        "id": 281237347,
+        "avatar_url": "https://avatars.githubusercontent.com/u/281237347?v=4",
+        "html_url": "https://github.com/NX-lite"
       }
     },
     {
@@ -91,21 +100,21 @@
       }
     },
     {
-      "total": 16,
-      "author": {
-        "login": "xijing21",
-        "id": 84754181,
-        "avatar_url": "https://avatars.githubusercontent.com/u/84754181?v=4",
-        "html_url": "https://github.com/xijing21"
-      }
-    },
-    {
       "total": 17,
       "author": {
         "login": "JoannaWu84",
         "id": 132031800,
         "avatar_url": "https://avatars.githubusercontent.com/u/132031800?v=4",
         "html_url": "https://github.com/JoannaWu84"
+      }
+    },
+    {
+      "total": 22,
+      "author": {
+        "login": "xijing21",
+        "id": 84754181,
+        "avatar_url": "https://avatars.githubusercontent.com/u/84754181?v=4",
+        "html_url": "https://github.com/xijing21"
       }
     },
     {
@@ -136,7 +145,7 @@
       }
     },
     {
-      "total": 529,
+      "total": 571,
       "author": {
         "login": "weilinfox",
         "id": 54651938,
@@ -146,7 +155,7 @@
     }
   ],
   "ruyisdk_org_data": {
-    "generatedAt": "2026-12-02T15:24:57.563Z",
+    "generatedAt": "2027-01-01T00:11:50.270Z",
     "source": "https://api.github.com/repos/ruyisdk/ruyisdk-website/stats/contributors"
   }
 }
