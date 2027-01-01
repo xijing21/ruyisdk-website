@@ -1,13 +1,13 @@
 {
   "data": {
-    "stargazers_count": 65,
-    "forks_count": 38,
+    "stargazers_count": 66,
+    "forks_count": 37,
     "subscribers_count": 2,
     "open_issues_count": 0,
-    "prs_count": 362
+    "prs_count": 367
   },
   "ruyisdk_org_data": {
-    "generatedAt": "2026-12-04T09:50:31.693Z",
+    "generatedAt": "2027-01-01T00:11:47.902Z",
     "source": "https://api.github.com/repos/ruyisdk/support-matrix"
   }
 }
